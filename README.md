@@ -7,13 +7,13 @@ I cleaned and merged presidential election data (MIT Election Lab) with census d
 
 ## 🔧 Tools & Packages Used
 - R, R Markdown
-- tidyverse, skimr, lubridate, janitor, flextable, ggplot2, flextable, stringr, patchwork, ggthemes, ggpubr, worldcloud2
+- tidyverse (ggplot2, stringr, lubridate), skimr, janitor, flextable, patchwork, ggthemes, ggpubr, wordcloud2
 
 ## 📁 Project Files
-- `Final_Report_Eloy.Rmd` – Full analysis written in R Markdown
-- `Final_Report_Eloy.pdf` – knitted report to PDF
+- `Final_Report_Eloy (1).Rmd` – Full analysis written in R Markdown
+- `Final_Report_Eloy (1).pdf` – knitted report to PDF
 - `elections_data.csv` – Raw election results dataset (1976–2020) from MIT Election Lab  
-- `census_data.csv` – State-level demographic and economic data (2008–2021) from the U.S. Census
+- `census_data.csv` – State-level demographic and economic data from the U.S. Census, 2008–2021. There is no 2020 data, so the 2021 figures are labelled as 2020
 
 ## 🎯 Project Goals
 - Clean and merge state-level election and demographic data
